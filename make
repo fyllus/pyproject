@@ -9,7 +9,7 @@ from pathlib import Path
 import tomlkit as tk
 
 from goastty import SyncExecution, SyncTask
-from goastty.liblinux.models import ObjectScript, ObjectShell
+from goastty.unix.models import ObjectScript, ObjectShell
 
 ROOT = Path(__file__).parent
 SRC = ROOT / "src"
